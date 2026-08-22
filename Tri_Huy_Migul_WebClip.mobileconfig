@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+ "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>FullScreen</key>
+            <true/>
+            <key>IconIsPrecomposed</key>
+            <true/>
+            <key>IsRemovable</key>
+            <true/>
+            <key>Label</key>
+            <string>Trí Huy Migul</string>
+            <key>PayloadDescription</key>
+            <string>Trí Huy Migul Purple Glass Web Clip</string>
+            <key>PayloadDisplayName</key>
+            <string>Trí Huy Migul</string>
+            <key>PayloadIdentifier</key>
+            <string>com.trihuy.migul.webclip</string>
+            <key>PayloadOrganization</key>
+            <string>Trí Huy Migul</string>
+            <key>PayloadType</key>
+            <string>com.apple.webClip.managed</string>
+            <key>PayloadUUID</key>
+            <string>F6ED91EB-FC97-4C02-8B47-7FC41D961426</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>Precomposed</key>
+            <true/>
+            <key>URL</key>
+            <string>https://example.com/</string>
+        </dict>
+    </array>
+    <key>PayloadDescription</key>
+    <string>Trí Huy Migul Purple Glass Web Clip</string>
+    <key>PayloadDisplayName</key>
+    <string>Trí Huy Migul Purple Glass</string>
+    <key>PayloadIdentifier</key>
+    <string>com.trihuy.migul.profile</string>
+    <key>PayloadOrganization</key>
+    <string>Trí Huy Migul</string>
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>B22C7E86-E89F-47FC-B199-EA0E75059E0F</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+</dict>
+</plist>
